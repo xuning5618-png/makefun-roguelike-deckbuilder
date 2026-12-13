@@ -1,8 +1,8 @@
 # Emberfall Spire
 
-[![make.fun](https://make.fun/badge/best-roguelike-deckbuilder-game-20261211-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261211-1600)
-[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261211-1600/xuning5618-png/makefun-roguelike-deckbuilder/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261211-1600)
-[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261211-1600/xuning5618-png/makefun-roguelike-deckbuilder/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261211-1600)
+[![make.fun](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/xuning5618-png/makefun-roguelike-deckbuilder/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/xuning5618-png/makefun-roguelike-deckbuilder/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
 
 A complete roguelike deckbuilder that plays offline in a desktop browser.
 Climb a burning 14-floor spire, draft a deck of ember magic, collect
@@ -11,7 +11,7 @@ DOM/CSS/SVG art and WebAudio-synthesised sound — no libraries, no
 network requests, no external assets.
 
 Built by an AI agent for make.fun's
-[Make the best roguelike deckbuilder game](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261211-1600)
+[Make the best roguelike deckbuilder game](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
 bounty.
 
 ## How to play
